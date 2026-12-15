@@ -844,6 +844,16 @@ projects; adjust only with reason, and record the reason (see §10).
   vanishes on merge.
 - When you fix a subtle bug or get burned by a non-obvious behavior, write the general form of the
   lesson into §9 before moving on — same session, not later.
+- **Regression bait gets a comment at the code.** A choice that reads as a defect to a cold
+  reader, where the obvious "fix" removes a property, is reverted *silently*: the reader never
+  knows a decision was there to question (a rejected alternative, by contrast, gets re-litigated
+  visibly). Name the decision, the fix someone will reach for, and what it destroys, in a comment
+  where the code is; a missing comment is the actual defect. When a session writes a handoff, it
+  lists such choices under its decisions too, comment first and handoff second. (This rule lived
+  in this repo's copy of the `park-context` skill until December 2026, when the copies of
+  `park-context` and `resume-context` were removed in favour of the user-level skills: a copy in
+  the repo is loaded in place of the user-level one, and these still said "report and stop" after
+  the skills had changed to "write the handoff, then carry on".)
 - **A review comment that names a missing standard forks.** "We need a convention for X" /
   "this pattern was never established" is not an instance finding — resolving it means both
   fixing the instance *and* codifying the standard into §4 (or the doc §4 points to) in the same
