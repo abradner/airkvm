@@ -35,7 +35,7 @@ clang-format = "23.1.1"
 # no npm and no node_modules (§4): nothing in packages/console is compiled, and
 # the firmware embeds the literal files.
 node = "26"
-"npm:typescript" = "7.0.2"
+"npm:typescript" = "7.1.2"
 # The coordinator (Rails). Exact, not "4.0": coordinator/.ruby-version and the
 # Dockerfile carry the same version, and a floating pin here would be a second, later
 # Ruby the moment 4.0.7 ships — §6.1's "a version pinned in one place and
